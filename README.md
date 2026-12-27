@@ -31,3 +31,10 @@ The program contains :
         d)  Remove the most common words.
 
         e) Fix spelling errors.
+
+
+## Example output
+
+![Histogram of the number of words per tweet](docs/images/words-per-tweet.png)
+
+![Letter frequency before and after converting to lowercase](docs/images/lowercase-before-after.png)
